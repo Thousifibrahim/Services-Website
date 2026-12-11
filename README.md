@@ -11,7 +11,7 @@ This repository contains the source code and supporting files for **Startup-web*
 ## Getting started
 
 ```bash
-git clone https://github.com/Thousifibrahim/Startup-web.git
+git clone https://github.com/Thousifibrahim/Services-Website.git
 cd Startup-web
 ```
 
@@ -19,8 +19,8 @@ Check the repository files for the project-specific entry point and setup requir
 
 ## Project links
 
-- [Source code](https://github.com/Thousifibrahim/Startup-web)
-- [Issues and discussions](https://github.com/Thousifibrahim/Startup-web/issues)
+- [Source code](https://github.com/Thousifibrahim/Services-Website)
+- [Issues and discussions](https://github.com/Thousifibrahim/Services-Website/issues)
 
 ## License
 
