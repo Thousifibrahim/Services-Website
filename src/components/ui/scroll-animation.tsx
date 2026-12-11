@@ -1,10 +1,12 @@
 import { motion, useInView, Variants } from "framer-motion";
-import { useRef } from "react";
+import { useRef, type ReactNode } from "react";
+
+type TextRevealTag = "div" | "h1" | "h2" | "h3" | "h4" | "h5" | "h6" | "p" | "span";
 
 interface TextRevealProps {
   text: string;
   className?: string;
-  tag?: keyof JSX.IntrinsicElements;
+  tag?: TextRevealTag;
   delay?: number;
   duration?: number;
 }
@@ -81,7 +83,7 @@ export function TextReveal({
 }
 
 interface FadeInProps {
-    children: React.ReactNode;
+    children: ReactNode;
     className?: string;
     delay?: number;
     direction?: "up" | "down" | "left" | "right";
